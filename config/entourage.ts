@@ -38,19 +38,19 @@ export const entourage: EntourageRow[] = [
   ] },
   { id: "principal-sponsors", title: "Principal Sponsors", layout: "two", groups: [
     { id: "ninong", title: "Ninong", members: [
-      { name: "Francisco Gabriel" }, { name: "Michael Faustino" },
+      { name: "Francisco Gabriel" }, { name: "Reverend Michael Faustino" },
       { name: "Emilio Pacheco" }, { name: "Cristeto Garbin" },
       { name: "Allan Mejia" }, { name: "Victorino Pader" },
       { name: "Eric Julian" }, { name: "Adriano Catalan" },
       { name: "Fernando Mangalindan" }, { name: "Teodoro Pagaduan" },
       { name: "Rady Encarnacion" }, { name: "Joven Calunsag" },
       { name: "Gil Ventura" }, { name: "Ver Valdez" },
-      { name: "Artemio Capulong" }, { name: "Domingo De Guzman" }
+      { name: "Artemio Capulong" }, { name: "Vidal Melecitones" }
     ] },
     { id: "ninang", title: "Ninang", members: [
       { name: "Rosallie Gabriel" }, { name: "Maria Rosario Faustino" },
       { name: "Baby Esmas" }, { name: "Josie Tolentino" },
-      { name: "Lina Nonato" }, { name: "Marieta Mallari" },
+      { name: "Rosalina Donato" }, { name: "Marieta Mallari" },
       { name: "Pinky Guillero" }, { name: "Eunice Catalan" },
       { name: "Angie Lozano" }, { name: "Ofelia Ongan" },
       { name: "Ofelia Liwanag" }, { name: "Rosalie Calunsag" },
@@ -67,7 +67,7 @@ export const entourage: EntourageRow[] = [
       { name: "Michael Santiago" }, { name: "Jan Harry Madrona" },
       { name: "Ace Jimuel Martinez" }, { name: "Rafael Paginag" },
       { name: "Stephen Kenji Pader" }, { name: "Kevin Genzola" },
-      { name: "Rheyverl Kenth Naparan" }, { name: "John Cedrick Martinez" }
+      { name: "Rheyverl Kenth Naparan" }, { name: "John Cedrick Martinez" }, { name: "Mac Michael Ledda" }
     ] },
     { id: "bridesmaids", title: "Bridesmaids", members: [
       { name: "Rosemarie Sabatin" }, { name: "Jhigie Magbalot" },
@@ -98,12 +98,12 @@ export const entourage: EntourageRow[] = [
       { name: "Kheily Jayeanne Gabriel" },
       { name: "Elisha Faye Mauricio" }, { name: "Laiane Crish Semira" },
       { name: "Shane Channel Naparan" }, { name: "Chiara Joyce Fronda" },
-      { name: "Garlene Mye Centro" }, { name: "Axcel Ea Tolentino" }
+      { name: "Garlene Mye Centro" }, { name: "Axcel Ea Tolentino" }, { name: "Charmaine Joy Fronda" }
     ] }
   ] },
   { id: "flower-girl-escorts", layout: "flowers", groups: [
     { id: "flower-girl-escorts-list", title: "Flower Girl Escorts", members: [
-      { name: "Ethan Angelo Valdez" }, { name: "Joseph Mauricio" }
+      { name: "Ethan Angelo Valdez" }, { name: "Joseph Mauricio" }, { name: "Jared Romeo Fronda" }
     ] }
   ] }
 ];
