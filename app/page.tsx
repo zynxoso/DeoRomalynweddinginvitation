@@ -38,7 +38,7 @@ export default async function Home() {
             <p className="venue-type">The ceremony</p>
             <h3>{wedding.ceremony.name}</h3>
             <p>Join us as we say &ldquo;I do.&rdquo;</p>
-            <div className="venue-time"><Clock3 size={15} />{wedding.ceremony.time}</div>
+            <div className="venue-time"><Clock3 size={15} />Ceremony starts at 9 AM</div>
             <p className="venue-directions"><MapPin size={15} />{wedding.ceremony.hall}</p>
             <p className="venue-officiant">Wedding officiant <span>{wedding.ceremony.officiant}</span></p>
             <Botanical className="venue-flower" />
