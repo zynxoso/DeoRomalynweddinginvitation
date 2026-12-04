@@ -1,0 +1,43 @@
+{
+  "name": "wedding-monogram",
+  "version": "1.0.0",
+  "description": "Deo & Romalyn — 20-second garden wedding monogram",
+  "repository": {},
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.541",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.541"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.541",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.12.0",
+    "fontkit": "^2.0.4",
+    "prettier": "3.8.1",
+    "sharp": "^0.35.5",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio src/index-v2.jsx --no-open",
+    "build": "remotion bundle src/index-v2.jsx",
+    "assets": "node scripts/prepare-assets.mjs",
+    "preview": "node scripts/render-v2.mjs preview",
+    "render": "node scripts/render-v2.mjs video",
+    "lint": "eslint src",
+    "verify": "node scripts/verify-v2.mjs",
+    "assets:v2": "node scripts/prepare-v2.mjs",
+    "package:v2": "node scripts/package-v2.mjs",
+    "render:v1": "node scripts/render.mjs video"
+  },
+  "allowScripts": {
+    "esbuild": false
+  },
+  "type": "module"
+}

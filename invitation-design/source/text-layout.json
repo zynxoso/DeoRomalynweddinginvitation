@@ -1,0 +1,917 @@
+[
+  {
+    "page": 1,
+    "text": "D",
+    "font": "serif",
+    "size": 73,
+    "x": 557.5,
+    "y": 335,
+    "width": 50.443,
+    "bounds": {
+      "minX": 534.6875,
+      "minY": 289.229,
+      "maxX": 579.1445,
+      "maxY": 335.292
+    }
+  },
+  {
+    "page": 1,
+    "text": "&",
+    "font": "italic",
+    "size": 43,
+    "x": 602.5,
+    "y": 339,
+    "width": 32.464999999999996,
+    "bounds": {
+      "minX": 589.3472555555556,
+      "minY": 310.061,
+      "maxX": 618.9905,
+      "maxY": 339.516
+    }
+  },
+  {
+    "page": 1,
+    "text": "R",
+    "font": "serif",
+    "size": 73,
+    "x": 645.5,
+    "y": 335,
+    "width": 49.129,
+    "bounds": {
+      "minX": 623.9285000000001,
+      "minY": 289.156,
+      "maxX": 670.9405,
+      "maxY": 335
+    }
+  },
+  {
+    "page": 1,
+    "text": "TOGETHER WITH OUR FAMILIES",
+    "font": "sans",
+    "size": 21,
+    "x": 602.5,
+    "y": 421,
+    "width": 375.0375,
+    "bounds": {
+      "minX": 415.19124999999997,
+      "minY": 405.565,
+      "maxX": 789.3152500000002,
+      "maxY": 421.315
+    }
+  },
+  {
+    "page": 1,
+    "text": "we invite you to share in the joy",
+    "font": "serif",
+    "size": 33,
+    "x": 602.5,
+    "y": 476,
+    "width": 409.3979999999999,
+    "bounds": {
+      "minX": 397.70200000000006,
+      "minY": 452.075,
+      "maxX": 807.1660000000002,
+      "maxY": 485.306
+    }
+  },
+  {
+    "page": 1,
+    "text": "of our wedding celebration",
+    "font": "serif",
+    "size": 33,
+    "x": 602.5,
+    "y": 519,
+    "width": 347.0280000000001,
+    "bounds": {
+      "minX": 430.174,
+      "minY": 495.042,
+      "maxX": 775.3870000000001,
+      "maxY": 528.24
+    }
+  },
+  {
+    "page": 1,
+    "text": "Deo",
+    "font": "serif",
+    "size": 150,
+    "x": 602.5,
+    "y": 674,
+    "width": 235.65,
+    "bounds": {
+      "minX": 489.625,
+      "minY": 579.95,
+      "maxX": 714.925,
+      "maxY": 675.95
+    }
+  },
+  {
+    "page": 1,
+    "text": "R. MARTINEZ",
+    "font": "sans",
+    "size": 27,
+    "x": 602.5,
+    "y": 720,
+    "width": 198.94899999999998,
+    "bounds": {
+      "minX": 504.9155,
+      "minY": 700.56,
+      "maxX": 700.6244999999999,
+      "maxY": 720
+    }
+  },
+  {
+    "page": 1,
+    "text": "&",
+    "font": "italic",
+    "size": 71,
+    "x": 602.5,
+    "y": 798,
+    "width": 53.605,
+    "bounds": {
+      "minX": 580.7826777777777,
+      "minY": 750.217,
+      "maxX": 629.7284999999999,
+      "maxY": 798.852
+    }
+  },
+  {
+    "page": 1,
+    "text": "Romalyn",
+    "font": "italic",
+    "size": 148,
+    "x": 602.5,
+    "y": 938,
+    "width": 484.40399999999994,
+    "bounds": {
+      "minX": 362.074,
+      "minY": 830.6013333333333,
+      "maxX": 842.3762857142858,
+      "maxY": 979.588
+    }
+  },
+  {
+    "page": 1,
+    "text": "P. MAURICIO",
+    "font": "sans",
+    "size": 27,
+    "x": 602.5,
+    "y": 1014,
+    "width": 190.93,
+    "bounds": {
+      "minX": 508.92499999999995,
+      "minY": 994.155,
+      "maxX": 697.1549999999997,
+      "maxY": 1014.405
+    }
+  },
+  {
+    "page": 1,
+    "text": "WEDNESDAY",
+    "font": "sans",
+    "size": 22,
+    "x": 602.5,
+    "y": 1101,
+    "width": 159.65499999999997,
+    "bounds": {
+      "minX": 523.0355000000001,
+      "minY": 1084.8407755102041,
+      "maxX": 682.3274999999999,
+      "maxY": 1101.33
+    }
+  },
+  {
+    "page": 1,
+    "text": "DECEMBER 23, 2026",
+    "font": "serif",
+    "size": 52,
+    "x": 602.5,
+    "y": 1170,
+    "width": 430.61199999999997,
+    "bounds": {
+      "minX": 388.91,
+      "minY": 1135.6193333333333,
+      "maxX": 815.9859999999998,
+      "maxY": 1184.3074285714285
+    }
+  },
+  {
+    "page": 1,
+    "text": "9:00 AM",
+    "font": "sans",
+    "size": 33,
+    "x": 602.5,
+    "y": 1225,
+    "width": 131.84550000000002,
+    "bounds": {
+      "minX": 538.6727500000001,
+      "minY": 1200.745,
+      "maxX": 666.11275,
+      "maxY": 1225.495
+    }
+  },
+  {
+    "page": 1,
+    "text": "CEREMONY",
+    "font": "sans",
+    "size": 20,
+    "x": 602.5,
+    "y": 1305,
+    "width": 126.81,
+    "bounds": {
+      "minX": 539.695,
+      "minY": 1290.3,
+      "maxX": 665.9049999999999,
+      "maxY": 1305.3
+    }
+  },
+  {
+    "page": 1,
+    "text": "Luntiang Oasis Farm and Resort",
+    "font": "serif",
+    "size": 47,
+    "x": 602.5,
+    "y": 1362,
+    "width": 595.161,
+    "bounds": {
+      "minX": 306.4705,
+      "minY": 1327.925,
+      "maxX": 899.1404999999999,
+      "maxY": 1375.16
+    }
+  },
+  {
+    "page": 1,
+    "text": "RECEPTION",
+    "font": "sans",
+    "size": 20,
+    "x": 602.5,
+    "y": 1442,
+    "width": 130.06,
+    "bounds": {
+      "minX": 538.87,
+      "minY": 1427.3,
+      "maxX": 666.1299999999999,
+      "maxY": 1442.3
+    }
+  },
+  {
+    "page": 1,
+    "text": "Luntiang Oasis Farm and Resort",
+    "font": "serif",
+    "size": 45,
+    "x": 602.5,
+    "y": 1502,
+    "width": 569.8349999999999,
+    "bounds": {
+      "minX": 319.06750000000005,
+      "minY": 1469.375,
+      "maxX": 886.5174999999999,
+      "maxY": 1514.6
+    }
+  },
+  {
+    "page": 1,
+    "text": "Brgy. San Rafael, Guimba, Nueva Ecija",
+    "font": "sans",
+    "size": 25,
+    "x": 602.5,
+    "y": 1549,
+    "width": 424.87499999999994,
+    "bounds": {
+      "minX": 391.8125,
+      "minY": 1530.625,
+      "maxX": 813.4375000000002,
+      "maxY": 1555.375
+    }
+  },
+  {
+    "page": 1,
+    "text": "DRESS CODE",
+    "font": "sans",
+    "size": 20,
+    "x": 602.5,
+    "y": 1630,
+    "width": 146.48000000000002,
+    "bounds": {
+      "minX": 530.66,
+      "minY": 1615.3,
+      "maxX": 674.74,
+      "maxY": 1630.3
+    }
+  },
+  {
+    "page": 1,
+    "text": "Formal or semi-formal attire",
+    "font": "serif",
+    "size": 33,
+    "x": 602.5,
+    "y": 1681,
+    "width": 367.48799999999994,
+    "bounds": {
+      "minX": 420.076,
+      "minY": 1657.042,
+      "maxX": 784.8514000000002,
+      "maxY": 1681.429
+    }
+  },
+  {
+    "page": 1,
+    "text": "in soft pastel colors",
+    "font": "italic",
+    "size": 33,
+    "x": 602.5,
+    "y": 1724,
+    "width": 222.35399999999998,
+    "bounds": {
+      "minX": 492.11499999999995,
+      "minY": 1700.042,
+      "maxX": 713.0606071428568,
+      "maxY": 1733.075
+    }
+  },
+  {
+    "page": 2,
+    "text": "D",
+    "font": "serif",
+    "size": 73,
+    "x": 557.5,
+    "y": 339,
+    "width": 50.443,
+    "bounds": {
+      "minX": 534.6875,
+      "minY": 293.229,
+      "maxX": 579.1445,
+      "maxY": 339.292
+    }
+  },
+  {
+    "page": 2,
+    "text": "&",
+    "font": "italic",
+    "size": 43,
+    "x": 602.5,
+    "y": 343,
+    "width": 32.464999999999996,
+    "bounds": {
+      "minX": 589.3472555555556,
+      "minY": 314.061,
+      "maxX": 618.9905,
+      "maxY": 343.516
+    }
+  },
+  {
+    "page": 2,
+    "text": "R",
+    "font": "serif",
+    "size": 73,
+    "x": 645.5,
+    "y": 339,
+    "width": 49.129,
+    "bounds": {
+      "minX": 623.9285000000001,
+      "minY": 293.156,
+      "maxX": 670.9405,
+      "maxY": 339
+    }
+  },
+  {
+    "page": 2,
+    "text": "Principal",
+    "font": "serif",
+    "size": 95,
+    "x": 602.5,
+    "y": 477,
+    "width": 338.865,
+    "bounds": {
+      "minX": 436.8675,
+      "minY": 408.125,
+      "maxX": 768.9874999999998,
+      "maxY": 503.125
+    }
+  },
+  {
+    "page": 2,
+    "text": "Sponsors",
+    "font": "italic",
+    "size": 108,
+    "x": 602.5,
+    "y": 581,
+    "width": 334.584,
+    "bounds": {
+      "minX": 439.70079999999996,
+      "minY": 512.312,
+      "maxX": 767.7747142857143,
+      "maxY": 610.7
+    }
+  },
+  {
+    "page": 2,
+    "text": "NINONG",
+    "font": "sans",
+    "size": 23,
+    "x": 350,
+    "y": 722,
+    "width": 105.45649999999999,
+    "bounds": {
+      "minX": 298.88175,
+      "minY": 705.095,
+      "maxX": 402.0382499999999,
+      "maxY": 722.345
+    }
+  },
+  {
+    "page": 2,
+    "text": "Francisco Gabriel",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 815,
+    "width": 268.20300000000003,
+    "bounds": {
+      "minX": 217.4585,
+      "minY": 786.725,
+      "maxX": 482.8925,
+      "maxY": 815.507
+    }
+  },
+  {
+    "page": 2,
+    "text": "Michael Faustino",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 874,
+    "width": 260.364,
+    "bounds": {
+      "minX": 221.26100000000002,
+      "minY": 845.725,
+      "maxX": 478.778,
+      "maxY": 874.507
+    }
+  },
+  {
+    "page": 2,
+    "text": "Emilio Pacheco",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 933,
+    "width": 231.894,
+    "bounds": {
+      "minX": 235.652,
+      "minY": 904.725,
+      "maxX": 464.54299999999995,
+      "maxY": 933.507
+    }
+  },
+  {
+    "page": 2,
+    "text": "Cristeto Garbin",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 992,
+    "width": 243.906,
+    "bounds": {
+      "minX": 229.958,
+      "minY": 963.725,
+      "maxX": 471.21200000000005,
+      "maxY": 992.507
+    }
+  },
+  {
+    "page": 2,
+    "text": "Allan Mejia",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 1051,
+    "width": 178.62,
+    "bounds": {
+      "minX": 260.573,
+      "minY": 1022.725,
+      "maxX": 439.3712857142857,
+      "maxY": 1061.998
+    }
+  },
+  {
+    "page": 2,
+    "text": "Victorino Pader",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 1110,
+    "width": 242.46300000000002,
+    "bounds": {
+      "minX": 228.61249999999998,
+      "minY": 1081.725,
+      "maxX": 470.1785,
+      "maxY": 1110.507
+    }
+  },
+  {
+    "page": 2,
+    "text": "Eric Julian",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 1169,
+    "width": 159.93900000000002,
+    "bounds": {
+      "minX": 271.62949999999995,
+      "minY": 1140.725,
+      "maxX": 429.22849999999994,
+      "maxY": 1178.516
+    }
+  },
+  {
+    "page": 2,
+    "text": "Adriano Catalan",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 1228,
+    "width": 255.68400000000003,
+    "bounds": {
+      "minX": 222.041,
+      "minY": 1199.725,
+      "maxX": 477.1010000000001,
+      "maxY": 1228.507
+    }
+  },
+  {
+    "page": 2,
+    "text": "Fernando Mangalindan",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 1287,
+    "width": 353.1840000000001,
+    "bounds": {
+      "minX": 174.96799999999996,
+      "minY": 1258.725,
+      "maxX": 525.851,
+      "maxY": 1297.92
+    }
+  },
+  {
+    "page": 2,
+    "text": "Teodoro Pagaduan",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 1346,
+    "width": 281.385,
+    "bounds": {
+      "minX": 210.7895,
+      "minY": 1317.725,
+      "maxX": 489.9515,
+      "maxY": 1356.92
+    }
+  },
+  {
+    "page": 2,
+    "text": "Rady Encarnacion",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 1405,
+    "width": 278.148,
+    "bounds": {
+      "minX": 212.52499999999998,
+      "minY": 1376.725,
+      "maxX": 488.333,
+      "maxY": 1415.959
+    }
+  },
+  {
+    "page": 2,
+    "text": "Joven Calunsag",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 1464,
+    "width": 232.05,
+    "bounds": {
+      "minX": 232.18099999999998,
+      "minY": 1435.725,
+      "maxX": 465.51800000000003,
+      "maxY": 1474.92
+    }
+  },
+  {
+    "page": 2,
+    "text": "Gil Ventura",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 1523,
+    "width": 179.20499999999998,
+    "bounds": {
+      "minX": 262.30850000000004,
+      "minY": 1494.725,
+      "maxX": 439.6637857142857,
+      "maxY": 1523.468
+    }
+  },
+  {
+    "page": 2,
+    "text": "Ver Valdez",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 1582,
+    "width": 163.29299999999998,
+    "bounds": {
+      "minX": 268.1975,
+      "minY": 1553.725,
+      "maxX": 430.2425,
+      "maxY": 1582.507
+    }
+  },
+  {
+    "page": 2,
+    "text": "Artemio Capulong",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 1641,
+    "width": 287.3910000000001,
+    "bounds": {
+      "minX": 206.18749999999997,
+      "minY": 1612.725,
+      "maxX": 493.18849999999986,
+      "maxY": 1651.92
+    }
+  },
+  {
+    "page": 2,
+    "text": "Vidal Melecitones",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 1700,
+    "width": 272.805,
+    "bounds": {
+      "minX": 213.4415,
+      "minY": 1671.725,
+      "maxX": 484.6475,
+      "maxY": 1700.507
+    }
+  },
+  {
+    "page": 2,
+    "text": "Mac Michael Ledda",
+    "font": "serif",
+    "size": 39,
+    "x": 350,
+    "y": 1759,
+    "width": 296.9460000000001,
+    "bounds": {
+      "minX": 202.96999999999997,
+      "minY": 1730.725,
+      "maxX": 498.53428571428566,
+      "maxY": 1759.507
+    }
+  },
+  {
+    "page": 2,
+    "text": "NINANG",
+    "font": "sans",
+    "size": 23,
+    "x": 855,
+    "y": 722,
+    "width": 103.3865,
+    "bounds": {
+      "minX": 804.91675,
+      "minY": 705.1065,
+      "maxX": 906.0032500000001,
+      "maxY": 722.345
+    }
+  },
+  {
+    "page": 2,
+    "text": "Rosallie Gabriel",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 815,
+    "width": 244.413,
+    "bounds": {
+      "minX": 734.3925,
+      "minY": 786.725,
+      "maxX": 975.9975000000002,
+      "maxY": 815.507
+    }
+  },
+  {
+    "page": 2,
+    "text": "Maria Rosario Faustino",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 874,
+    "width": 355.836,
+    "bounds": {
+      "minX": 678.525,
+      "minY": 849.508,
+      "maxX": 1031.5140000000001,
+      "maxY": 874.507
+    }
+  },
+  {
+    "page": 2,
+    "text": "Baby Esmas",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 933,
+    "width": 177.489,
+    "bounds": {
+      "minX": 767.8545,
+      "minY": 904.725,
+      "maxX": 941.9894999999999,
+      "maxY": 943.959
+    }
+  },
+  {
+    "page": 2,
+    "text": "Josie Tolentino",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 992,
+    "width": 228.38400000000001,
+    "bounds": {
+      "minX": 739.014,
+      "minY": 963.725,
+      "maxX": 967.7880000000004,
+      "maxY": 1001.516
+    }
+  },
+  {
+    "page": 2,
+    "text": "Lina Nonato",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 1051,
+    "width": 192.465,
+    "bounds": {
+      "minX": 760.0545000000001,
+      "minY": 1026.625,
+      "maxX": 949.8285000000002,
+      "maxY": 1051.572
+    }
+  },
+  {
+    "page": 2,
+    "text": "Marieta Mallari",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 1110,
+    "width": 238.52400000000003,
+    "bounds": {
+      "minX": 737.1809999999999,
+      "minY": 1081.725,
+      "maxX": 972.9360000000001,
+      "maxY": 1110.468
+    }
+  },
+  {
+    "page": 2,
+    "text": "Pinky Guillero",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 1169,
+    "width": 223.35300000000004,
+    "bounds": {
+      "minX": 744.8834999999999,
+      "minY": 1140.725,
+      "maxX": 965.2725000000002,
+      "maxY": 1179.959
+    }
+  },
+  {
+    "page": 2,
+    "text": "Eunice Catalan",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 1228,
+    "width": 230.99700000000004,
+    "bounds": {
+      "minX": 741.1005,
+      "minY": 1199.725,
+      "maxX": 969.7575,
+      "maxY": 1228.507
+    }
+  },
+  {
+    "page": 2,
+    "text": "Angie Lozano",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 1287,
+    "width": 211.02900000000005,
+    "bounds": {
+      "minX": 749.3685,
+      "minY": 1262.157,
+      "maxX": 959.1105000000002,
+      "maxY": 1297.92
+    }
+  },
+  {
+    "page": 2,
+    "text": "Ofelia Ongan",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 1346,
+    "width": 207.28500000000003,
+    "bounds": {
+      "minX": 753.2684999999999,
+      "minY": 1317.686,
+      "maxX": 957.9015,
+      "maxY": 1356.92
+    }
+  },
+  {
+    "page": 2,
+    "text": "Ofelia Liwanag",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 1405,
+    "width": 231.192,
+    "bounds": {
+      "minX": 741.3149999999999,
+      "minY": 1376.686,
+      "maxX": 970.0890000000002,
+      "maxY": 1415.92
+    }
+  },
+  {
+    "page": 2,
+    "text": "Rosalie Calunsag",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 1464,
+    "width": 258.92100000000005,
+    "bounds": {
+      "minX": 727.1385,
+      "minY": 1435.725,
+      "maxX": 983.9535000000001,
+      "maxY": 1474.92
+    }
+  },
+  {
+    "page": 2,
+    "text": "Maria Luisa Barawid",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 1523,
+    "width": 312.819,
+    "bounds": {
+      "minX": 700.0335,
+      "minY": 1494.725,
+      "maxX": 1011.4275000000004,
+      "maxY": 1523.507
+    }
+  },
+  {
+    "page": 2,
+    "text": "Marivic Reyes",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 1582,
+    "width": 213.993,
+    "bounds": {
+      "minX": 749.4465,
+      "minY": 1557.508,
+      "maxX": 960.2415000000003,
+      "maxY": 1592.959
+    }
+  },
+  {
+    "page": 2,
+    "text": "Genoveva Langcay",
+    "font": "serif",
+    "size": 39,
+    "x": 855,
+    "y": 1641,
+    "width": 280.21500000000003,
+    "bounds": {
+      "minX": 716.8034999999999,
+      "minY": 1616.196,
+      "maxX": 995.0685000000001,
+      "maxY": 1651.959
+    }
+  }
+]

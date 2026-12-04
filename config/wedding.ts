@@ -14,7 +14,7 @@ export const wedding = {
   dayLabel: new Intl.DateTimeFormat("en-US", { weekday: "long", timeZone: timezone }).format(dateValue),
   headerDate: new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: timezone }).format(dateValue).toUpperCase(),
   dateNumerals: [date.slice(5, 7), date.slice(8, 10), date.slice(2, 4)],
-  ceremony: { name: "Luntian Garden", time: null, mapsUrl: null } as WeddingVenue,
+  ceremony: { name: "Luntiang Oasis Farm and Resort", time: null, mapsUrl: null } as WeddingVenue,
   reception: {
     name: "Luntiang Oasis Farm and Resort",
     time: null,

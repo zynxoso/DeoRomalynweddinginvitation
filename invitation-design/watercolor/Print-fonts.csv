@@ -1,0 +1,116 @@
+﻿Template,Text,Font,Print size (pt)
+01 Invitation,Deo,Allison-Regular,78.0
+01 Invitation,AND,Times-Roman,11.0
+01 Invitation,Romalyn,Allison-Regular,75.0
+01 Invitation,"Togetherwithourfamilies,",Times-Roman,13.0
+01 Invitation,weinviteyoutocelebrateourwedding.,Times-Roman,13.0
+01 Invitation,DECEMBER,Times-Roman,13.0
+01 Invitation,23,Allison-Regular,46.0
+01 Invitation,WEDNESDAY,Times-Roman,10.0
+01 Invitation,9:00AM,Times-Roman,11.0
+01 Invitation,2026,Times-Roman,13.0
+01 Invitation,LuntiangOasisFarmandResort,Times-Roman,14.0
+01 Invitation,"Guimba,NuevaEcija",Times-Roman,12.0
+02 Save the Date,SavetheDate,Allison-Regular,53.0
+02 Save the Date,FORTHEWEDDINGOF,Times-Roman,11.0
+02 Save the Date,Deo,Allison-Regular,78.0
+02 Save the Date,AND,Times-Roman,11.0
+02 Save the Date,Romalyn,Allison-Regular,75.0
+02 Save the Date,DECEMBER,Times-Roman,13.0
+02 Save the Date,23,Allison-Regular,46.0
+02 Save the Date,WEDNESDAY,Times-Roman,10.0
+02 Save the Date,9:00AM,Times-Roman,11.0
+02 Save the Date,2026,Times-Roman,13.0
+02 Save the Date,LuntiangOasisFarmandResort,Times-Roman,13.0
+03 Details,Details,Allison-Regular,57.6
+03 Details,THECEREMONY,Times-Roman,10.4
+03 Details,LuntiangOasisFarmandResort,Times-Roman,17.6
+03 Details,"Wednesday,December23,2026at9:00AM",Times-Roman,10.4
+03 Details,DRESSCODE,Times-Roman,10.4
+03 Details,Formalorsemi-formalattire,Times-Roman,13.6
+03 Details,"inpastelpink,blue,green,orlavender.",Times-Roman,10.4
+03 Details,Deo&Romalyn,Allison-Regular,28.8
+04 Reception,PLEASEJOINUSFOROUR,Times-Roman,9.6
+04 Reception,Reception,Allison-Regular,56.0
+04 Reception,LUNTIANGOASISFARMANDRESORT,Times-Roman,12.0
+04 Reception,"Brgy.SanRafael,Guimba,NuevaEcija",Times-Roman,10.4
+04 Reception,"December23,2026",Times-Roman,10.4
+04 Reception,Deo&Romalyn,Allison-Regular,28.8
+05 RSVP,Rsvp,Allison-Regular,55.3
+05 RSVP,KINDLYREPLY,Times-Roman,9.1
+05 RSVP,Name,Times-Roman,10.5
+05 RSVP,Acceptswithpleasure,Times-Roman,10.5
+05 RSVP,Regretfullydeclines,Times-Roman,10.5
+05 RSVP,Numberattending,Times-Roman,9.8
+05 RSVP,"Withlove,Deo&Romalyn",Allison-Regular,19.6
+06 RSVP QR,Rsvp,Allison-Regular,55.3
+06 RSVP QR,SCANTORSVP,Times-Roman,9.1
+06 RSVP QR,SendyourreplytoDeoandRomalyn.,Times-Roman,9.8
+06 RSVP QR,"Withlove,Deo&Romalyn",Allison-Regular,19.6
+07 Wedding Program,THEWEDDINGOF,Times-Roman,10.4
+07 Wedding Program,Deo,Allison-Regular,62.4
+07 Wedding Program,AND,Times-Roman,8.8
+07 Wedding Program,Romalyn,Allison-Regular,60.0
+07 Wedding Program,"DECEMBER23,2026",Times-Roman,10.4
+07 Wedding Program,WeddingProgram,Allison-Regular,38.4
+07 Wedding Program,CEREMONY·9:00AM,Times-Roman,10.4
+07 Wedding Program,LuntiangOasisFarmandResort,Times-Roman,13.6
+07 Wedding Program,RECEPTION,Times-Roman,10.4
+07 Wedding Program,LuntiangOasisFarmandResort,Times-Roman,13.6
+07 Wedding Program,"Brgy.SanRafael,Guimba,NuevaEcija",Times-Roman,9.6
+07 Wedding Program,FlowerGirl:CharmaineJoyFronda,Times-Roman,9.6
+07 Wedding Program,Escort:JaredRomeoFronda,Times-Roman,9.6
+08 Welcome Sign,Welcome,Allison-Regular,262.8
+08 Welcome Sign,TOOURWEDDING,Times-Roman,46.8
+08 Welcome Sign,Deo,Allison-Regular,280.8
+08 Welcome Sign,AND,Times-Roman,39.6
+08 Welcome Sign,Romalyn,Allison-Regular,270.0
+08 Welcome Sign,DECEMBER232026,Times-Roman,54.0
+09 Seating Chart,Ourfavoritepeople,Allison-Regular,136.8
+09 Seating Chart,PLEASEFINDYOURSEAT,Times-Roman,79.2
+09 Seating Chart,Table1Table2Table3,Allison-Regular,93.6
+09 Seating Chart,Table4Table5Table6,Allison-Regular,93.6
+10 Table Number,Table,Allison-Regular,75.0
+10 Table Number,1,Times-Roman,100.0
+10 Table Number,Deo&Romalyn,Allison-Regular,36.0
+11 Menu,Menu,Allison-Regular,57.6
+11 Menu,STARTER,Times-Roman,10.4
+11 Menu,MAINCOURSE,Times-Roman,10.4
+11 Menu,DESSERT,Times-Roman,10.4
+11 Menu,Deo&Romalyn,Allison-Regular,28.8
+12 Thank You,ThankYou,Allison-Regular,89.6
+12 Thank You,Thankyouforsharingourweddingdaywithus.,Times-Roman,18.2
+12 Thank You,Yourloveandsupportmeansomuchtous.,Times-Roman,18.2
+12 Thank You,Deo&Romalyn,Allison-Regular,50.4
+13 Favor Tag,ASWEETTHANKYOU,Times-Roman,9.0
+13 Favor Tag,Deo,Allison-Regular,46.8
+13 Favor Tag,Rom,Allison-Regular,45.0
+13 Favor Tag,AND,Times-Roman,6.6
+13 Favor Tag,alyn,Allison-Regular,45.0
+13 Favor Tag,"DECEMBER23,2026",Times-Roman,7.8
+14 Invitation A5,Deo&Romalyn,Allison-Regular,100.87
+14 Invitation A5,"Togetherwithourfamilies,weinviteyoutoourwedding.",Times-Roman,18.19
+14 Invitation A5,"WEDNESDAY·DECEMBER23,2026",Times-Roman,21.5
+14 Invitation A5,Ceremony&Reception·9:00AMceremony,Times-Roman,21.5
+14 Invitation A5,LuntiangOasisFarmandResort,Times-Roman,26.46
+14 Invitation A5,"Brgy.SanRafael,Guimba,NuevaEcija",Times-Roman,16.54
+14 Invitation A5,Formalorsemi-formalattireinsoftpastels,Times-Roman,16.54
+15 Principal Sponsors A5,PrincipalSponsors,Allison-Regular,76.06
+15 Principal Sponsors A5,NINONGNINANG,Times-Roman,14.88
+15 Principal Sponsors A5,FranciscoGabrielRosallieGabriel,Times-Roman,15.05
+15 Principal Sponsors A5,MichaelFaustinoMariaRosarioFaustino,Times-Roman,15.05
+15 Principal Sponsors A5,EmilioPachecoBabyEsmas,Times-Roman,15.05
+15 Principal Sponsors A5,CristetoGarbinJosieTolentino,Times-Roman,15.05
+15 Principal Sponsors A5,AllanMejiaLinaNonato,Times-Roman,15.05
+15 Principal Sponsors A5,VictorinoPaderMarietaMallari,Times-Roman,15.05
+15 Principal Sponsors A5,EricJulianPinkyGuillero,Times-Roman,15.05
+15 Principal Sponsors A5,AdrianoCatalanEuniceCatalan,Times-Roman,15.05
+15 Principal Sponsors A5,FernandoMangalindanAngieLozano,Times-Roman,15.05
+15 Principal Sponsors A5,TeodoroPagaduanOfeliaOngan,Times-Roman,15.05
+15 Principal Sponsors A5,RadyEncarnacionOfeliaLiwanag,Times-Roman,15.05
+15 Principal Sponsors A5,JovenCalunsagRosalieCalunsag,Times-Roman,15.05
+15 Principal Sponsors A5,GilVenturaMariaLuisaBarawid,Times-Roman,15.05
+15 Principal Sponsors A5,VerValdezMarivicReyes,Times-Roman,15.05
+15 Principal Sponsors A5,ArtemioCapulongGenovevaLangcay,Times-Roman,15.05
+15 Principal Sponsors A5,VidalMelecitones,Times-Roman,15.05
+15 Principal Sponsors A5,MacMichaelLedda,Times-Roman,15.05

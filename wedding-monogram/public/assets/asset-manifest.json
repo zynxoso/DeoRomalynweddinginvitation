@@ -1,0 +1,73 @@
+{
+  "florals": [
+    {
+      "name": "flower-blush",
+      "nativeWidth": 1254,
+      "nativeHeight": 1254,
+      "exportLongestEdge": 2048,
+      "alpha": true
+    },
+    {
+      "name": "flower-peach",
+      "nativeWidth": 1312,
+      "nativeHeight": 1199,
+      "exportLongestEdge": 2048,
+      "alpha": true
+    },
+    {
+      "name": "flower-yellow",
+      "nativeWidth": 1312,
+      "nativeHeight": 1199,
+      "exportLongestEdge": 2048,
+      "alpha": true
+    },
+    {
+      "name": "flower-lavender",
+      "nativeWidth": 1536,
+      "nativeHeight": 1024,
+      "exportLongestEdge": 2048,
+      "alpha": true
+    },
+    {
+      "name": "branch-eucalyptus",
+      "nativeWidth": 1024,
+      "nativeHeight": 1536,
+      "exportLongestEdge": 2048,
+      "alpha": true
+    },
+    {
+      "name": "branch-olive",
+      "nativeWidth": 1024,
+      "nativeHeight": 1536,
+      "exportLongestEdge": 2048,
+      "alpha": true
+    },
+    {
+      "name": "sprig-ivory",
+      "nativeWidth": 1024,
+      "nativeHeight": 1536,
+      "exportLongestEdge": 2048,
+      "alpha": true
+    },
+    {
+      "name": "sprig-lavender",
+      "nativeWidth": 1024,
+      "nativeHeight": 1536,
+      "exportLongestEdge": 2048,
+      "alpha": true
+    }
+  ],
+  "photos": [
+    "garden-bench.webp",
+    "pine-road.webp"
+  ],
+  "font": "Cormorant Garamond Regular",
+  "palette": {
+    "ivory": "#FFFCF5",
+    "sage": "#3D5548",
+    "blush": "#F8CECF",
+    "peach": "#F7D9BF",
+    "yellow": "#FDEDA2",
+    "lavender": "#DBCEE8"
+  }
+}
