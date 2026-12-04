@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowUpRight, CalendarDays, Clock3, Flower2, Heart, MapPin, Wine } from "lucide-react";
+import { ArrowUpRight, CalendarDays, Clock3, Flower2, MapPin, Wine } from "lucide-react";
 import { wedding } from "@/config/wedding";
 import { InvitationShell } from "@/components/invitation-shell";
 import { Reveal } from "@/components/animations/reveal";
@@ -63,13 +63,15 @@ export default async function Home() {
 
     <section id="rsvp" className="rsvp-section section-space"><div className="section-container rsvp-layout"><Reveal className="rsvp-copy"><span className="rsvp-script">Will you join us?</span><h2>A place in our day.<br /><em>A place in our hearts.</em></h2><p>We would love to celebrate with you. {rsvpEnabled ? "Please let us know whether you can join us using the form." : "Online RSVP is currently closed."}</p><p className="rsvp-contact">{rsvpEnabled ? "Need to change your response? Please contact us directly." : "For now, please contact us directly to let us know if you can make it."}</p><div className="rsvp-signature">{wedding.names.first} <i>&</i> {wedding.names.second}</div><Botanical className="rsvp-flower" /></Reveal><Reveal delay={0.1}><RsvpForm enabled={rsvpEnabled} /></Reveal></div></section>
 
-    <section className="gift-note" aria-labelledby="gift-title">
-      <Reveal className="gift-card">
-        <Heart size={18} aria-hidden="true" />
-        <h2 id="gift-title">A note on gifts</h2>
+    <section className="gift-note section-container" aria-labelledby="gift-title">
+      <div className="gift-heading">
+        <Botanical className="gift-sprig" />
+        <h2 id="gift-title">A note<br /><em>on gifts</em></h2>
+      </div>
+      <div className="gift-copy">
         <p className="gift-presence">Having our family and friends with us is the greatest gift of all.</p>
         <p className="gift-message">If you&rsquo;d like to give us a gift, we&rsquo;d be grateful for a contribution toward our future together, or a surprise of your own choosing.</p>
-      </Reveal>
+      </div>
     </section>
 
     <section className="closing section-container section-space"><Reveal className="closing-photo"><Image src={wedding.photos.closing.src} alt={wedding.photos.closing.alt} fill quality={95} sizes="(max-width: 760px) 100vw, 70vw" /></Reveal><Reveal className="closing-copy"><Flower2 size={28} strokeWidth={1} /><h2>We can&apos;t wait<br /><em>to see you.</em></h2><p>{wedding.closing}</p><span className="closing-names">{wedding.names.first} & {wedding.names.second}</span><span className="closing-date">{wedding.dateLabel}</span></Reveal></section>
