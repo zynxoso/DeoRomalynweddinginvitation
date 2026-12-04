@@ -38,14 +38,15 @@ export const entourage: EntourageRow[] = [
   ] },
   { id: "principal-sponsors", title: "Principal Sponsors", layout: "two", groups: [
     { id: "ninong", title: "Ninong", members: [
-      { name: "Francisco Gabriel" }, { name: "Reverend Michael Faustino" },
+      { name: "Francisco Gabriel" }, { name: "Michael Faustino" },
       { name: "Emilio Pacheco" }, { name: "Cristeto Garbin" },
       { name: "Allan Mejia" }, { name: "Victorino Pader" },
       { name: "Eric Julian" }, { name: "Adriano Catalan" },
       { name: "Fernando Mangalindan" }, { name: "Teodoro Pagaduan" },
       { name: "Rady Encarnacion" }, { name: "Joven Calunsag" },
       { name: "Gil Ventura" }, { name: "Ver Valdez" },
-      { name: "Artemio Capulong" }, { name: "Vidal Melecitones" }
+      { name: "Artemio Capulong" }, { name: "Vidal Melecitones" },
+      { name: "Arthur Feliciano" }
     ] },
     { id: "ninang", title: "Ninang", members: [
       { name: "Rosallie Gabriel" }, { name: "Maria Rosario Faustino" },

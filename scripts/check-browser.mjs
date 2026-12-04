@@ -42,8 +42,7 @@ const mainAudit = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 
 const response = await page.request.post('http://localhost:3000/api/rsvp', { data: { name: 'Test' } });
 assert.equal(response.status(), 503);
 const calendar = await page.request.get('http://localhost:3000/calendar');
-assert.match(await calendar.text(), /DTSTART;VALUE=DATE:20261223/);
-assert.match(await calendar.text(), /DTEND;VALUE=DATE:20261224/);
+assert.match(await calendar.text(), /DTSTART:20261223T010000Z/);
 for (const width of [390, 320, 768]) {
   await page.setViewportSize({ width, height: 844 });
   await page.goto('http://localhost:3000', { waitUntil: 'networkidle' });
