@@ -133,6 +133,7 @@ p { color:var(--muted); }
   .venue-map-heading .button { width:100%; padding-inline:12px; font-size:10px; }
   .venue-map-frame { height:340px; }
 }
+.entourage,.dress-code,.gift-note { background:var(--ivory); }
 .entourage { border-bottom:1px solid var(--line); }
 .rsvp-fields { border:0; margin:0; padding:0; min-width:0; }
 .entourage-container { max-width:960px; }

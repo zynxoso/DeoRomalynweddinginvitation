@@ -13,12 +13,12 @@ export interface EntourageGroup {
 export interface EntourageRow {
   id: string;
   title?: string;
-  layout: "couple" | "two" | "three" | "flowers";
+  layout: "couple" | "single" | "two" | "three" | "flowers";
   groups: EntourageGroup[];
 }
 
 // Names and titles confirmed by the couple. Repeat a person under each role
-// they hold; groomsmen and bridesmaids are independent, unpaired lists.
+// they hold; groomsmen and bridesmaids follow the couple's confirmed order.
 export const entourage: EntourageRow[] = [
   { id: "couple", layout: "couple", groups: [
     { id: "bride-and-groom", title: "Bride & Groom", members: [
@@ -35,6 +35,13 @@ export const entourage: EntourageRow[] = [
       { name: "Cresencia C. Martinez", label: "Mother" },
       { name: "Diomedes B. Martinez", label: "Father" }
     ] }
+  ] },
+  { id: "honor-attendants", layout: "two", groups: [
+    { id: "best-man", title: "Best Man", members: [{ name: "Alexander Ramos" }] },
+    { id: "maid-of-honor", title: "Maid of Honor", members: [{ name: "Rosemarie P. Mauricio" }] }
+  ] },
+  { id: "officiant", layout: "single", groups: [
+    { id: "wedding-officiant", title: "Wedding Officiant", members: [{ name: "Rev. Michael Faustino" }] }
   ] },
   { id: "principal-sponsors", title: "Principal Sponsors", layout: "two", groups: [
     { id: "ninong", title: "Ninong", members: [
@@ -59,17 +66,13 @@ export const entourage: EntourageRow[] = [
       { name: "Genoveva Langcay" }
     ] }
   ] },
-  { id: "honor-attendants", layout: "two", groups: [
-    { id: "best-man", title: "Best Man", members: [{ name: "Alexander Ramos" }] },
-    { id: "maid-of-honor", title: "Maid of Honor", members: [{ name: "Rosemarie P. Mauricio" }] }
-  ] },
   { id: "wedding-party", layout: "two", groups: [
     { id: "groomsmen", title: "Groomsmen", members: [
       { name: "Michael Santiago" }, { name: "Jan Harry Madrona" },
-      { name: "Ace Jimuel Martinez" }, { name: "Rafael Paginag" },
-      { name: "Stephen Kenji Pader" }, { name: "Kevin Genzola" },
-      { name: "Rheyverl Kenth Naparan" }, { name: "John Cedrick Martinez" },
-      { name: "Mark Angelo Villo" }
+      { name: "Ace Jimuel Martinez" }, { name: "Mark Angelo Villo" },
+      { name: "Steven Kenjie Pader" }, { name: "Jonathan Lescano" },
+      { name: "Rheyverl Kenth Naparan" }, { name: "Rafael Paginag" },
+      { name: "John Cedrick Martinez" }
     ] },
     { id: "bridesmaids", title: "Bridesmaids", members: [
       { name: "Rosemarie Sabatin" }, { name: "Jhigie Magbalot" },
@@ -87,7 +90,7 @@ export const entourage: EntourageRow[] = [
       { name: "Jhigie Magbalot" }, { name: "Jan Harry Madrona" }
     ] },
     { id: "cord-sponsors", title: "Cord Sponsors", paired: true, members: [
-      { name: "Melody Grace Pacheco" }, { name: "Kevin Genzola" }
+      { name: "Melody Grace Pacheco" }, { name: "Jonathan Lescano" }
     ] }
   ] },
   { id: "bearers", layout: "three", groups: [
