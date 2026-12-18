@@ -69,7 +69,7 @@ export const entourage: EntourageRow[] = [
       { name: "Ace Jimuel Martinez" }, { name: "Rafael Paginag" },
       { name: "Stephen Kenji Pader" }, { name: "Kevin Genzola" },
       { name: "Rheyverl Kenth Naparan" }, { name: "John Cedrick Martinez" },
-      { name: "Mac Michael Ledda" }, { name: "Mark Angelo Villo" }
+      { name: "Mark Angelo Villo" }
     ] },
     { id: "bridesmaids", title: "Bridesmaids", members: [
       { name: "Rosemarie Sabatin" }, { name: "Jhigie Magbalot" },

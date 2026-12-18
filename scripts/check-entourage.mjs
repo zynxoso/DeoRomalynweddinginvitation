@@ -30,7 +30,7 @@ try {
     await page.waitForTimeout(width === 1440 ? 1200 : 100);
     const section = page.locator('#entourage');
     const nameCount = await section.locator('.entourage-name').count();
-    assert.equal(nameCount, 79);
+    assert.equal(nameCount, 78);
     assert.equal(await section.getByRole('heading', { level: 3 }).count(), 16);
     assert.equal(await section.getByRole('heading', { level: 4 }).count(), 2);
     assert.deepEqual(await section.evaluate(el => [el.previousElementSibling?.id, el.nextElementSibling?.id]), ['the-day', 'dress-code']);
@@ -42,7 +42,7 @@ try {
       ['Ninang', ['Rosallie Gabriel', 'Maria Rosario Faustino', 'Baby Esmas', 'Josie Tolentino', 'Rosalina Donato', 'Marieta Mallari', 'Pinky Guillero', 'Eunice Catalan', 'Angie Lozano', 'Ofelia Ongan', 'Ofelia Liwanag', 'Rosalie Calunsag', 'Maria Luisa Barawid', 'Marivic Reyes', 'Genoveva Langcay']],
       ['Flower Girl Escorts', ['Ethan Angelo Valdez', 'Joseph Mauricio', 'Jared Romeo Fronda']],
       ['Best Man', ['Alexander Ramos']],
-      ['Groomsmen', ['Michael Santiago', 'Jan Harry Madrona', 'Ace Jimuel Martinez', 'Rafael Paginag', 'Stephen Kenji Pader', 'Kevin Genzola', 'Rheyverl Kenth Naparan', 'John Cedrick Martinez', 'Mac Michael Ledda', 'Mark Angelo Villo']],
+      ['Groomsmen', ['Michael Santiago', 'Jan Harry Madrona', 'Ace Jimuel Martinez', 'Rafael Paginag', 'Stephen Kenji Pader', 'Kevin Genzola', 'Rheyverl Kenth Naparan', 'John Cedrick Martinez', 'Mark Angelo Villo']],
       ['Bridesmaids', ['Rosemarie Sabatin', 'Jhigie Magbalot', 'Rhea Apostol', 'Alexis Tolentino', 'Ronalyn Paginag', 'Melody Grace Pacheco', 'Sheila Mae Pader', 'Thyrnne Miel Martinez', 'Nerizza Cullado']],
       ['Coin Bearer', ['Achilles Mon Quizon']],
       ['Bible Bearer', ['Zymond Elizan']],
