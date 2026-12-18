@@ -60,7 +60,7 @@ export const entourage: EntourageRow[] = [
     ] }
   ] },
   { id: "honor-attendants", layout: "two", groups: [
-    { id: "best-man", title: "Best Man", members: [{ name: "John Michael Martinez" }] },
+    { id: "best-man", title: "Best Man", members: [{ name: "Alexander Ramos" }] },
     { id: "maid-of-honor", title: "Maid of Honor", members: [{ name: "Rosemarie P. Mauricio" }] }
   ] },
   { id: "wedding-party", layout: "two", groups: [
@@ -68,14 +68,15 @@ export const entourage: EntourageRow[] = [
       { name: "Michael Santiago" }, { name: "Jan Harry Madrona" },
       { name: "Ace Jimuel Martinez" }, { name: "Rafael Paginag" },
       { name: "Stephen Kenji Pader" }, { name: "Kevin Genzola" },
-      { name: "Rheyverl Kenth Naparan" }, { name: "John Cedrick Martinez" }, { name: "Mac Michael Ledda" }
+      { name: "Rheyverl Kenth Naparan" }, { name: "John Cedrick Martinez" },
+      { name: "Mac Michael Ledda" }, { name: "Mark Angelo Villo" }
     ] },
     { id: "bridesmaids", title: "Bridesmaids", members: [
       { name: "Rosemarie Sabatin" }, { name: "Jhigie Magbalot" },
       { name: "Rhea Apostol" }, { name: "Alexis Tolentino" },
       { name: "Ronalyn Paginag" }, { name: "Melody Grace Pacheco" },
       { name: "Sheila Mae Pader" }, { name: "Thyrnne Miel Martinez" },
-      { name: "Zeane Clarenze Liwanag" }
+      { name: "Nerizza Cullado" }
     ] }
   ] },
   { id: "sponsors", layout: "three", groups: [
