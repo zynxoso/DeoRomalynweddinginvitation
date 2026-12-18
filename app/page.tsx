@@ -5,7 +5,7 @@ import { InvitationShell } from "@/components/invitation-shell";
 import { Reveal } from "@/components/animations/reveal";
 import { Botanical } from "@/components/botanical";
 import { Countdown } from "@/components/countdown";
-import { Gallery } from "@/components/gallery";
+import { DeferredGallery } from "@/components/deferred-gallery";
 import { RsvpForm } from "@/components/rsvp-form";
 import { EntourageSection } from "@/components/entourage-section";
 import { VenueMap } from "@/components/venue-map";
@@ -17,7 +17,7 @@ export default async function Home() {
   const rsvpEnabled = rsvpConfigured();
   return <InvitationShell><main id="main">
     <section id="home" className="hero">
-      <div className="hero-backdrop"><Image src={wedding.photos.hero.src} alt={wedding.photos.hero.alt} fill loading="eager" fetchPriority="high" quality={95} sizes="(max-width: 760px) 173vw, (max-width: 1050px) 150vw, 100vw" /></div>
+      <div className="hero-backdrop"><Image src={wedding.photos.hero.src} alt={wedding.photos.hero.alt} fill loading="eager" quality={85} sizes="(max-width: 760px) 173vw, (max-width: 1050px) 150vw, 100vw" /></div>
       <div className="hero-shade" aria-hidden="true" />
       <div className="hero-copy section-container">
         <div className="hero-heading"><p className="eyebrow">A day for love. A lifetime together.</p><h1 id="couple-names" tabIndex={-1}>{wedding.names.first}<span className="name-second"><i>&</i> {wedding.names.second}</span></h1></div>
@@ -27,7 +27,7 @@ export default async function Home() {
 
     <section className="save-date" aria-labelledby="date-title"><Reveal className="section-container date-layout"><div className="date-invitation"><Flower2 size={30} strokeWidth={1} /><h2 id="date-title">Keep this day<br /><em>close to your heart.</em></h2><a className="text-link" href="/calendar" download="deo-and-romalyn.ics"><CalendarDays size={16} /> Save to calendar <ArrowUpRight size={15} /></a></div><div className="date-countdown"><p className="date-numerals">{wedding.dateNumerals[0]} <span>/</span> {wedding.dateNumerals[1]} <span>/</span> {wedding.dateNumerals[2]}</p><Countdown /></div></Reveal></section>
 
-    <section id="our-moments" className="moments section-container section-space"><Reveal><div className="section-heading"><p className="eyebrow">Our favorite place is together</p><h2>A little glimpse <em>of us.</em></h2><p>{wedding.story}</p></div></Reveal><Reveal delay={0.1}><Gallery /></Reveal></section>
+    <section id="our-moments" className="moments section-container section-space"><Reveal><div className="section-heading"><p className="eyebrow">Our favorite place is together</p><h2>A little glimpse <em>of us.</em></h2><p>{wedding.story}</p></div></Reveal><Reveal delay={0.1}><DeferredGallery /></Reveal></section>
 
     <section id="the-day" className="the-day section-space">
       <div className="section-container">
@@ -74,6 +74,6 @@ export default async function Home() {
       </div>
     </section>
 
-    <section className="closing section-container section-space"><Reveal className="closing-photo"><Image src={wedding.photos.closing.src} alt={wedding.photos.closing.alt} fill quality={95} sizes="(max-width: 760px) 100vw, 70vw" /></Reveal><Reveal className="closing-copy"><Flower2 size={28} strokeWidth={1} /><h2>We can&apos;t wait<br /><em>to see you.</em></h2><p>{wedding.closing}</p><span className="closing-names">{wedding.names.first} & {wedding.names.second}</span><span className="closing-date">{wedding.dateLabel}</span></Reveal></section>
+    <section className="closing section-container section-space"><Reveal className="closing-photo"><Image src={wedding.photos.closing.src} alt={wedding.photos.closing.alt} fill quality={85} sizes="(max-width: 760px) 100vw, 70vw" /></Reveal><Reveal className="closing-copy"><Flower2 size={28} strokeWidth={1} /><h2>We can&apos;t wait<br /><em>to see you.</em></h2><p>{wedding.closing}</p><span className="closing-names">{wedding.names.first} & {wedding.names.second}</span><span className="closing-date">{wedding.dateLabel}</span></Reveal></section>
   </main></InvitationShell>;
 }

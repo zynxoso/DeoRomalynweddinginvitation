@@ -1,7 +1,21 @@
 "use client";
 import { useRef, useState } from "react";
 import { ArrowUpRight, Check, Heart } from "lucide-react";
-import { rsvpSchema, type RsvpResponse } from "@/lib/rsvp";
+import type { RsvpResponse } from "@/lib/rsvp";
+
+function validateRsvp(input: { name: FormDataEntryValue | null; attendance: FormDataEntryValue | null; message: FormDataEntryValue | null }): { ok: true; data: RsvpResponse } | { ok: false; errors: Record<string, string> } {
+  const errors: Record<string, string> = {};
+  const name = typeof input.name === "string" ? input.name.trim() : "";
+  if (name.length < 2) errors.name = "Please enter your full name.";
+  else if (name.length > 100) errors.name = "Please use 100 characters or fewer.";
+  const attendance = input.attendance === "accept" || input.attendance === "decline" ? input.attendance : null;
+  if (!attendance) errors.attendance = "Please choose whether you can join us.";
+  const message = typeof input.message === "string" ? input.message.trim() : "";
+  if (message.length > 1000) errors.message = "Please keep your message under 1,000 characters.";
+  if (Object.keys(errors).length > 0 || !attendance) return { ok: false, errors };
+  return { ok: true, data: { name, attendance, message } };
+}
+
 export function RsvpForm({ enabled = false }: { enabled?: boolean }) {
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [preview, setPreview] = useState<RsvpResponse | null>(null);
@@ -15,8 +29,8 @@ export function RsvpForm({ enabled = false }: { enabled?: boolean }) {
     event.preventDefault();
     if (preview || submitting.current || saved) return;
     const data = new FormData(event.currentTarget);
-    const parsed = rsvpSchema.safeParse({ name: data.get("name"), attendance: data.get("attendance"), message: data.get("message") });
-    if (!parsed.success) { const nextErrors: Record<string, string> = {}; parsed.error.issues.forEach(issue => { nextErrors[String(issue.path[0])] = issue.message; }); setErrors(nextErrors); form.current?.querySelector<HTMLInputElement>(`[name="${Object.keys(nextErrors)[0]}"]`)?.focus(); return; }
+    const parsed = validateRsvp({ name: data.get("name"), attendance: data.get("attendance"), message: data.get("message") });
+    if (!parsed.ok) { setErrors(parsed.errors); form.current?.querySelector<HTMLInputElement>(`[name="${Object.keys(parsed.errors)[0]}"]`)?.focus(); return; }
     setErrors({});
     if (!enabled) { setPreview(parsed.data); return; }
     setSendError(""); submitting.current = true; setSending(true);

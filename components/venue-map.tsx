@@ -1,8 +1,11 @@
+"use client";
 import { ArrowUpRight, MapPin } from "lucide-react";
 import { Reveal } from "@/components/animations/reveal";
+import { useInvitationOpened } from "@/components/invitation-context";
 import type { WeddingVenue } from "@/types/wedding";
 
 export function VenueMap({ venue }: { venue: WeddingVenue }) {
+  const opened = useInvitationOpened();
   if (!venue.mapsEmbedUrl || !venue.mapsUrl) return null;
 
   return <Reveal className="venue-map">
@@ -16,7 +19,7 @@ export function VenueMap({ venue }: { venue: WeddingVenue }) {
         Open in Google Maps <ArrowUpRight size={16} aria-hidden="true" />
       </a>
     </div>
-    <iframe
+    {opened ? <iframe
       className="venue-map-frame"
       src={venue.mapsEmbedUrl}
       title={`Reception location: ${venue.name}`}
@@ -25,6 +28,6 @@ export function VenueMap({ venue }: { venue: WeddingVenue }) {
       allowFullScreen
       loading="lazy"
       referrerPolicy="strict-origin-when-cross-origin"
-    />
+    /> : <div className="venue-map-frame" aria-hidden="true" />}
   </Reveal>;
 }
